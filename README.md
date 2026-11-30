@@ -54,7 +54,6 @@ End-to-end clinical ML pipeline featuring scheduled `Apache Airflow` ingestion, 
 - **Data Extraction & Automation:** Built `Python`, `Postman` and `Jira`/`Confluence` REST API scripts (`JQL`) to extract, clean and structure operational data across **50+ Jira instances**, including CSV bulk imports/exports and schema mappings for R&D team onboarding.
 - **Dashboards & Reporting:** Built `Jira`, **Grafana** and **AWS CloudWatch** dashboards for ticket velocity, SLA and service-health tracking, saving **~15 hours/month** of manual reporting and helping cut the global backlog by **~80%** (1,000+ to <200 open tickets) with a **4.9/5 user satisfaction rating**.
 - **Cloud Platform Operations:** Administered hybrid **Microsoft Azure** and **AWS** environments (`Entra ID`, VMs, RBAC, `EC2`, `ECS`, `S3`, `IAM`) with least-privilege access governance for global R&D teams, and worked with senior engineers on the Jira cloud migration audit.
-- **Change Management & Disaster Recovery:** Led CAB change management for zero-downtime cloud migrations and took part in full-site disaster recovery after a ransomware incident (`~200 machines` on-site within a `1,500-device` global recovery).
 
 ### Data & Reporting Analyst — Next Generation Technology Solutions (NGT Sol)
 *Lahore, Pakistan · On-site | Sep 2021 – May 2022*
