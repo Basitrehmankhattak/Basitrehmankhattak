@@ -13,7 +13,7 @@ My M2 combines data engineering, deep learning and networking, so I can build da
 
 Before my Master's, I spent **3+ years working with operational data and cloud platforms** at **u-blox** and **NGT Sol**. I built Python and REST API scripts to extract and clean data from 50+ Jira instances, created Grafana and CloudWatch dashboards for SLA tracking, and produced monthly KPI reports for enterprise clients. Today I apply that production mindset to **Data & Analytics Engineering**: **ETL/ELT pipelines**, **dimensional data models** and **data quality checks** that are tested, observable and easy to operate.
 
-- **Target:** a **4–6 month End-of-Studies Internship (*stage de fin d'études*) starting between February and May 2027** (*convention de stage* provided) in **Data Engineering**, **Analytics Engineering** or **Data Analysis** in Île-de-France.
+- **Target:** a **4–6 month End-of-Studies Internship (*stage de fin d'études*) starting between February and May 2027** (*convention de stage* provided) in **Data Engineering**, **Analytics Engineering** or **Data Analysis** in France.
 - **Languages:** English (Fluent / C1) · French (Intermediate / B1) · Urdu / Hindi (Native).
 
 ## Featured Projects
