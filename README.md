@@ -2,7 +2,6 @@
 **Data Engineering & Analytics Intern (Stage de fin d'études, Feb–May 2027) | Python · SQL · dbt · Airflow · Power BI · AWS | M2 Sorbonne Paris Nord | Ex-EPITA**  
 Paris, France (Île-de-France) | [Portfolio](https://basitrehmankhattak.github.io/BasiturRehmanPortfolio/) | [LinkedIn](https://www.linkedin.com/in/basitr-khattak/) | basitrehman97@gmail.com
 
-
 > *À la recherche d'un stage de fin d'études de 4 à 6 mois (début entre février et mai 2027) en Data Engineering, Analytics Engineering ou Data Analysis, partout en France (convention de stage fournie par l'Université Sorbonne Paris Nord).*
 
 ## About Me
@@ -50,14 +49,14 @@ End-to-end clinical ML pipeline featuring scheduled `Apache Airflow` ingestion, 
 ## Experience
 
 ### Data & Platform Operations Analyst — u-blox
-*u-blox (Swiss HQ), Lahore, Pakistan — Global Team | May 2022 – Sep 2024*
+*u-blox (Swiss HQ), Lahore, Pakistan — Global Team · May 2022 – Sep 2024*
 - **Data Extraction & Automation:** Built `Python`, `Postman` and `Jira`/`Confluence` REST API scripts (`JQL`) to extract, clean and structure operational data across **50+ Jira instances**, including CSV bulk imports/exports and schema mappings for R&D team onboarding.
 - **Dashboards & Reporting:** Built `Jira`, **Grafana** and **AWS CloudWatch** dashboards for ticket velocity, SLA and service-health tracking, saving **~15 hours/month** of manual reporting and helping cut the global backlog by **~80%** (1,000+ to <200 open tickets) with a **4.9/5 user satisfaction rating**.
 - **Cloud Platform Operations:** Administered hybrid **Microsoft Azure** and **AWS** environments (`Entra ID`, VMs, RBAC, `EC2`, `ECS`, `S3`, `IAM`) with least-privilege access governance for global R&D teams, and worked with senior engineers on the Jira cloud migration audit.
 - **Change Management & Disaster Recovery:** Led CAB change management for zero-downtime cloud migrations and took part in full-site disaster recovery after a ransomware incident (`~200 machines` on-site within a `1,500-device` global recovery).
 
 ### Data & Reporting Analyst — Next Generation Technology Solutions (NGT Sol)
-*Lahore, Pakistan · On-site | Sep 2021 – May 2022*
+*Lahore, Pakistan · On-site · Sep 2021 – May 2022*
 - **SLA & KPI Reporting:** Extracted, cleaned and analysed multi-client incident, resolution-time and uptime exports from `ServiceNow` using Excel and SQL to deliver monthly SLA reports and KPI dashboards.
 - **Data Consolidation:** Consolidated multi-client operational data into standardised KPI reports, improving data quality and reporting reliability.
 
