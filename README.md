@@ -57,7 +57,8 @@ End-to-end clinical ML pipeline featuring scheduled `Apache Airflow` ingestion, 
 
 ### Data & Reporting Analyst — Next Generation Technology Solutions (NGT Sol)
 *Lahore, Pakistan · On-site | Sep 2021 – May 2022*
-- **SLA & KPI Reporting:** Extracted, cleaned, and analyzed multi-client incident, resolution-time, and uptime exports from `ServiceNow` using Excel and SQL to deliver monthly SLA reports and KPI dashboards.
+- **SLA & KPI Reporting:** Extracted, cleaned and analysed multi-client incident, resolution-time and uptime exports from `ServiceNow` using Excel and SQL to deliver monthly SLA reports and KPI dashboards.
+- **Data Consolidation:** Consolidated multi-client operational data into standardised KPI reports, improving data quality and reporting reliability.
 - **Identity & Systems Administration:** Administered multi-site `Active Directory`, `Microsoft Entra ID / Office 365`, `Google Workspace` and `Okta` SSO, and managed `VMware` / `Hyper-V` virtualization and `Veeam` backup and recovery.
 
 ## Education & Certifications
