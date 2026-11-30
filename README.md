@@ -59,7 +59,7 @@ End-to-end clinical ML pipeline featuring scheduled `Apache Airflow` ingestion, 
 *Lahore, Pakistan · On-site | Sep 2021 – May 2022*
 - **SLA & KPI Reporting:** Extracted, cleaned and analysed multi-client incident, resolution-time and uptime exports from `ServiceNow` using Excel and SQL to deliver monthly SLA reports and KPI dashboards.
 - **Data Consolidation:** Consolidated multi-client operational data into standardised KPI reports, improving data quality and reporting reliability.
-- **Identity & Systems Administration:** Administered multi-site `Active Directory`, `Microsoft Entra ID / Office 365`, `Google Workspace` and `Okta` SSO, and managed `VMware` / `Hyper-V` virtualization and `Veeam` backup and recovery.
+
 
 ## Education & Certifications
 - **M2 Intelligent Systems & Computer Vision (SIVO)** — Université Sorbonne Paris Nord, Institut Galilée *(2026 – 2027)*
