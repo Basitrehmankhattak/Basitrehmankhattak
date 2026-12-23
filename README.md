@@ -17,21 +17,34 @@ Before my Master's, I spent **3+ years working with operational data and cloud p
 
 ## Featured Projects
 
-### 1. [Automated Weather ELT & Observability Pipeline](https://github.com/Basitrehmankhattak/weather_data_project)
+### 1. Media Blind Spots: which humanitarian crises does the world ignore?
+[Live site](https://basitrehmankhattak.github.io/media-blind-spots/) · [Code](https://github.com/Basitrehmankhattak/media-blind-spots)
+
+Automated ELT pipeline comparing global news attention (GDELT, ~100k events/day) with UN OCHA crisis severity data (HDX HAPI, 940k records) to detect under-reported crises, published as a public website refreshed by Airflow.
+
+- Ingested data with Python (paginated API, retries, idempotent downloads, backfills) and loaded it into Snowflake with internal stages and COPY INTO (JSON in VARIANT, lineage columns).
+- Modelled RAW / STAGE / MART layers in dbt with 19 data tests; de-duplicated multi-level UN data to avoid double counting.
+- Orchestrated daily and weekly Airflow 3 DAGs (download → load → dbt build → publish) with retries; secured Snowflake access with a key-pair service user.
+- Finding: Sudan has ~12% of measured crisis severity but only ~1% of news coverage.
+
+Tech: Python, Snowflake, dbt Core, Apache Airflow, Plotly, GitHub Pages.
+
+
+### 3. [Automated Weather ELT & Observability Pipeline](https://github.com/Basitrehmankhattak/weather_data_project)
 Containerized end-to-end **ELT pipeline** ingesting live meteorological REST API data into `PostgreSQL`, transforming staging layers into analytics-ready marts with **`dbt` Core**, orchestrated via **Apache Airflow**, and monitored in **Grafana**.
 - Built modular `dbt` staging and mart models with automated schema and data quality tests (`unique`, `not_null`), 12/12 passing.
 - Orchestrated containerized tasks using Airflow's `DockerOperator` and built live `Grafana` dashboards tracking ingestion latency, row throughput and pipeline health.
 - **Tech:** Python, PostgreSQL, dbt Core, Apache Airflow, Grafana, Docker Compose.
 
-### 2. [AWS Healthcare Big Data & MLOps Platform](https://github.com/Basitrehmankhattak/Aws-Healthcare-Bigdata-platform)
+### 3. [AWS Healthcare Big Data & MLOps Platform](https://github.com/Basitrehmankhattak/Aws-Healthcare-Bigdata-platform)
 Event-driven **Medallion (`Bronze` / `Silver` / `Gold`) data lake** processing IoT telemetry and clinical batch records inside a private AWS VPC, with automated anomaly detection and cloud monitoring.
 - **Tech:** AWS S3, Step Functions, Glue ETL, Athena, SageMaker, CloudWatch.
 
-### 3. [Semantic News Recommendation Platform](https://github.com/Basitrehmankhattak/news-recommendation-platform)
+### 4. [Semantic News Recommendation Platform](https://github.com/Basitrehmankhattak/news-recommendation-platform)
 Multi-stage recommendation pipeline on the Microsoft MIND dataset featuring `FAISS` vector retrieval, `LightGBM` ranking, and diversity re-ranking via Maximal Marginal Relevance (MMR).
 - **Tech:** Python, FastAPI, FAISS, LightGBM, PostgreSQL, Docker.
 
-### 4. [HealthVision: End-to-End MLOps Platform](https://github.com/Basitrehmankhattak/healthvision-diabetes-mlops)
+### 5. [HealthVision: End-to-End MLOps Platform](https://github.com/Basitrehmankhattak/healthvision-diabetes-mlops)
 End-to-end clinical ML pipeline featuring scheduled `Apache Airflow` ingestion, schema validation, `FastAPI` REST inference, interactive `Streamlit` UI, and live `Grafana` monitoring.
 - **Tech:** Apache Airflow, FastAPI, Streamlit, PostgreSQL, Grafana, Docker.
 
@@ -39,11 +52,10 @@ End-to-end clinical ML pipeline featuring scheduled `Apache Airflow` ingestion, 
 
 | Category | Tools & Technologies |
 | :--- | :--- |
-| **Core Data Stack** | Python (`pandas`, `requests`, `psycopg2`, `SQLAlchemy`) · SQL (`PostgreSQL`, `MySQL` — CTEs, Window Functions, Query Optimization) · `dbt` Core (Dimensional Modeling, Schema Tests) · Apache Airflow (`DockerOperator`, `PythonOperator`) · ETL / ELT Pipelines · Docker & Docker Compose · Git · Linux & Bash |
+| **Core Data Stack** | Python (`pandas`, `requests`, `psycopg2`, `SQLAlchemy`) · SQL (`PostgreSQL`, `MySQL` — CTEs, Window Functions, Query Optimization) · `dbt` Core (Dimensional Modeling, Schema Tests) · Apache Airflow (`DockerOperator`, `PythonOperator`) · ETL / ELT Pipelines ·Snowflake (stages, COPY INTO, VARIANT, key-pair auth) . Docker & Docker Compose · Git · Linux & Bash |
 | **BI & Observability** | Power BI · Grafana · AWS CloudWatch · Excel · Jira / Confluence (`JQL`, REST APIs) |
 | **Cloud Platforms** | **Microsoft Azure** (Certified Administrator; `Entra ID / Azure AD`, VMs, RBAC) · **AWS** (`S3`, `EC2`, `ECS`, `Glue ETL`, `Athena`, `Step Functions`, `Lambda`, `SageMaker`, `CloudWatch`, `IAM`) |
 | **ML & Working Knowledge** | MongoDB · FastAPI · Streamlit · MLflow · PyTorch · Scikit-Learn · LightGBM · FAISS · GitHub Actions / GitLab CI (`CI/CD`) |
-| **Currently Building** | Snowflake (Cloud Data Warehouse) |
 | **Infrastructure & Governance** | Linux (`Ubuntu`, `CentOS`, `RHEL`, `Debian`) · Windows Server (`AD DS`, `DNS`, `DHCP`, `GPO`) · `VMware ESXi` · `Hyper-V` · `Veeam` Backup & Recovery · `Okta` SSO · `ServiceNow` · ITIL / CAB |
 
 ## Experience
